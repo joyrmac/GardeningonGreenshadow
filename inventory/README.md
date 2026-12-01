@@ -5,8 +5,8 @@ Seeds, plants, supplies, and shopping lists.
 ## Current Inventory
 
 - **Master_Seed_and_Plant_List.md** - Complete list of all seeds and plants
-- **Seeds_Inventory_Early_2025.md** - What seeds we had in early 2025
-- **Seeds_Master_List.md** - Master seed tracking
+- **Seeds_Inventory_Early_2025.md** - What seeds we had in early 2025 (dated snapshot)
+- ~~Seeds_Master_List.md~~ - merged into Master_Seed_and_Plant_List.md (2026-12-01)
 
 ## Audits
 

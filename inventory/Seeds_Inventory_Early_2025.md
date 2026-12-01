@@ -1,4 +1,6 @@
 # Seeds at the beginning of 2025  
+
+> **See also:** [Master_Seed_and_Plant_List.md](Master_Seed_and_Plant_List.md) — the current master list (every item below is in it, tagged SI25). This file is Joy's verbatim early-2025 brain-dump, kept as a dated snapshot.
   
   
   

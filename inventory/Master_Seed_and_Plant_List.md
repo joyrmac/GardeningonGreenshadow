@@ -1,5 +1,7 @@
 # Master Consolidated Seed & Plant Inventory
 
+> **See also:** [Seeds_Inventory_Early_2025.md](Seeds_Inventory_Early_2025.md) (Joy's verbatim early-2025 seed brain-dump, kept as a dated snapshot) · Personal repo `apothecary/herbs/Herb_Garden_Plant_List.md` (what each herb is used for in the apothecary). This file is the master list of what is owned.
+
 Generated: 2026-03-07
 Sources: Seeds_Master_List.md, Seeds_Inventory_Early_2025.md, Leftover_Inventory_After_Bloomveil.csv, Bloomveil_Plant_List.csv, Bloomveil_Detailed_Planting.csv, Seed_Varieties_by_Square_Foot.csv, Edgeworth_Corner_Grid.csv
 
@@ -13,7 +15,7 @@ Files excluded (no plant/seed inventory data):
 ## How to read this list
 
 - **Appears in** uses these abbreviations:
-  - **SML** = Seeds_Master_List.md
+  - **SML** = Seeds_Master_List.md (retired 2026-12-01; every item is in this list)
   - **SI25** = Seeds_Inventory_Early_2025.md
   - **LEFT** = Leftover_Inventory_After_Bloomveil.csv
   - **BPL** = Bloomveil_Plant_List.csv
@@ -359,6 +361,8 @@ Files excluded (no plant/seed inventory data):
 | 177 | Basjoo Banana Tree | -- | Etsy | Live Plant | -- | SML |  |
 | 178 | Black Cohosh | -- | Etsy | Seed | -- | SML |  |
 | 229 | Bloomerang® Dark Purple Reblooming Lilac | Syringa x | Proven Winners Direct | Live Plant | -- | SML | See reference/plants/Bloomerang_Dark_Purple_Lilac.md |
+| ~~179~~ | ~~Josee Reblooming Lilac~~ | -- | Breck's | Live Plant | -- | SML | REMOVED May 2026 — never actually purchased (listed in SML in error). Not owned. |
+| ~~180~~ | ~~Sensation Lilac~~ | -- | Breck's | Live Plant | -- | SML | REMOVED May 2026 — never actually purchased (listed in SML in error). Not owned. |
 | 181 | Cherry Berry Hosta | -- | Breck's | Live Plant | -- | SML, LEFT | [MULTI-FILE] |
 | 182 | Enterprise Hosta | -- | Breck's | Live Plant | -- | LEFT |  |
 | 183 | Tokudama Flavocircinalis Hosta | -- | Breck's | Live Plant | -- | LEFT |  |
@@ -511,3 +515,5 @@ These appear only in the Edgeworth Corner Grid and are landscape/structural plan
 5. The Leftover_Inventory_After_Bloomveil.csv lists items that were NOT used in the Bloomveil plan and are available for other beds. These include: Snapdragon 'Orange Wonder', Snapdragon 'Tall Deluxe', Zinnia 'Macarenia' (listed as Etsy source -- also appears as Rare Seeds in SML), Candy Cane Stripe Zinnias, Cosmos 'Sea Shells', Cosmos 'Apricotta' (listed as Eden Brothers -- also appears as Rare Seeds in SML), Aster 'Salmon Janina', Dandelion 'Pink', Tweedia 'Heavenly Blue', Daisy 'Blue Disc African', Daisy 'Pink Shades Paper', all four Poppies, Bachelor Buttons, Johnny Jump Ups, Chamomile, Hyssop, three Hostas, Hardy Fern Collection, and Shade Designer Garden. (Sensation Lilac was previously listed here but was never actually purchased — removed May 2026.)
 
 6. Some items have conflicting supplier attributions across files (e.g., Cosmos 'Apricotta' listed as Rare Seeds in SML but Eden Brothers in LEFT; Zinnia 'Macarenia' listed as Rare Seeds in SML but Etsy in LEFT). Both suppliers are noted where this occurs.
+
+7. **Merged 2026-12-01 (Joy Library duplicate cleanup):** `Seeds_Master_List.md` was retired into this file. Every seed and plant it listed is already a row here (SML in "Appears in"). Its two lilacs (Josee, Sensation) are kept above as struck-through, not-owned rows. Its other content was a chat reply saying the list was organized "for your 2025 garden"; nothing else was unique.
