@@ -102,6 +102,8 @@ The **Potion Patch** (inside Wildwood's Tomato Circle) is the **only medicinal h
 
 The following plant suggestions can be incorporated into the Potion Patch or grown in pots near accessible paths.
 
+> **History (merged 2026-12-01 from the old Personal repo copy):** an earlier version of this guide recommended making **The Gloam** (then unplanned, twilight-themed, sign designed but no plant list) the apothecary garden — reasons given: no design to disrupt, witchy aesthetic, keeps medicinal herbs apart from ornamental and food beds, a guilt-free harvest zone, centralized. That plan was superseded on 2026-03-25: the Potion Patch is the only medicinal garden, and The Gloam is the Fireflies Forever shade garden.
+
 ### Layout Reference (Potion Patch Rings)
 
 Think of it as 4 zones based on plant behavior:
