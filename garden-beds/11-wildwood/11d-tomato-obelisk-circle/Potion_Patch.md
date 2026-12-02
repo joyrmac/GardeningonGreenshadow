@@ -32,12 +32,12 @@
 
         ╔═════════════════════════╗
         ║   TALL CENTER (3-5 ft)  ║
-        ║ Valerian, Mullein,      ║
-        ║ Echinacea, Angelica     ║
+        ║ Marshmallow, Mullein,   ║
+        ║ Echinacea, Nettle (pot) ║
         ╠═════════════════════════╣
         ║  MEDIUM MIDDLE (18-36") ║
-        ║ Astragalus, Yarrow,     ║
-        ║ St. John's, Hyssop      ║
+        ║ Skullcap, Yarrow,       ║
+        ║ Horehound, Anise Hyssop ║
         ╠═════════════════════════╣
         ║   SHORT OUTER (6-18")   ║
         ║ Calendula, Chamomile,   ║
@@ -90,6 +90,36 @@
 - ~~**Valerian**~~ — Increases CNS depression with Escitalopram. Grow as ornamental only if desired.
 - ~~**St. John's Wort**~~ — Serotonin syndrome risk with Escitalopram. Already planted in Fernwood as ornamental/pollinator plant — do NOT use medicinally.
 - ~~**Angelica**~~ — Removed to simplify. Can be added later if wanted.
+
+### MAY 2026 ADDITIONS (from the May plan; placed around the rings above)
+*Merged 2026-12-02. The May plan was written before the April medication-safety redesign, so its Valerian, St. John's Wort and Angelica lines are NOT carried over (see REMOVED above).*
+- **Common Evening Primrose** (2-3) — NATIVE biennial *(Oenothera biennis)*, yellow blooms open at dusk. Free from the property (wild plants). Can share the Mullein slot.
+- **Astragalus** (1-2) — Slow-build perennial. Check with your doctor or pharmacist before using it medicinally.
+- **Wormwood** (1-2) — *(Artemisia absinthium)* Protection/banishing herb, silver foliage. Ornamental and smudge use; not a tea herb.
+- **Foxglove Beardtongue** (3-5) — NATIVE penstemon *(Penstemon digitalis)*, white spikes, pollinator magnet. Divide the wild patch.
+- **Common Foxglove** (1-2) — *(Digitalis purpurea)* **⚠️ All parts toxic if eaten.** Ornamental only, never tea or food. Back of the middle ring, away from edible herbs.
+- **Lavender** (1-2) and **Rosemary** (1) — on the south edge, divided from the Spiral.
+- **Anise** (8-10) — *(Pimpinella anisum)* Digestive seed crop, outer ring.
+- **Hollyhock, French Dwarf** (5-8) — Vertical accent, biennial, outer ring.
+
+### CONTAINED POT (north arc of Potion Patch) — Ancestral Burning Herbs
+- **Mugwort** ⭐ — *(Artemisia vulgaris)* ALL FOUR ancestral traditions (French, German, Celtic, Norse — your #1 cross-tradition herb). **MUST be contained** (aggressive runner). Plant in a buried 12–18" pot with the rim above the soil line. Position: north arc of the C-shape (traditional witch/moon position). Primary smudge ingredient.
+
+---
+
+## Heritage Integration Notes (Added May 2026)
+
+The Potion Patch now reflects your actual ancestry breakdown:
+
+| Heritage | % | Plants in Potion Patch |
+|---|---|---|
+| **French + German** | 69.8% | Lavender, Rosemary (Provençal); Mugwort, Wormwood, Angelica (Germanic Northern) |
+| **British/Irish Celtic** | 10.7% | Mugwort, Yarrow, St. John's Wort (ornamental only, see REMOVED), Vervain (if added) |
+| **Eastern European** | 4.8% | Mugwort, Wormwood, St. John's Wort (ornamental only, see REMOVED) |
+| **Scandinavian (Norse)** | 3.1% | Mugwort, Yarrow, Wormwood |
+| **NC Native (cross-tradition)** | — | Common Evening Primrose, Penstemon digitalis, Common Foxglove (naturalized), Echinacea |
+
+**Key insight:** The plants that "show up" in multiple traditions (Mugwort everywhere, Wormwood 3-of-4, Yarrow 3-of-4) are the most efficient additions — they serve your whole heritage at once.
 
 ---
 
