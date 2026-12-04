@@ -98,6 +98,7 @@
 - Unknown: sow date, seed source (inventory #53 lists Rare Seeds and Southern Seed Co.), indoor or outdoor.
 - Care: rosemary from seed is slow and germinates poorly (common grower guidance); keep soil barely moist, bright light, good drainage.
 - Ties to the Ancestral Herb Garden plan (rosemary = remembrance, tradition).
+- Photos Dec 4: `photos/2026-12/`. Terracotta pot: one tiny seedling just unhooking (seed-leaf stage; too early to confirm it is rosemary). White pot: 4 rosemary sprigs that look like tip cuttings (rooted or not: unknown).
 
 ### Bloomveil Bed 🔄
 - **Status:** Weeding & mulching in progress; new perennials planted Apr 6
