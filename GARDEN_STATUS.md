@@ -92,6 +92,13 @@
 
 ## In Progress
 
+### Rosemary from seed (3 pots) 🌱
+- **Dec 4, 2026 (Joy):** rosemary seeds sown in 3 pots; **one seedling finally up.**
+- Joy also added a few **rosemary sprouts she found** to one pot as backup, so that pot holds seed + transplants.
+- Unknown: sow date, seed source (inventory #53 lists Rare Seeds and Southern Seed Co.), indoor or outdoor.
+- Care: rosemary from seed is slow and germinates poorly (common grower guidance); keep soil barely moist, bright light, good drainage.
+- Ties to the Ancestral Herb Garden plan (rosemary = remembrance, tradition).
+
 ### Bloomveil Bed 🔄
 - **Status:** Weeding & mulching in progress; new perennials planted Apr 6
 - **Date started:** Mar 23, 2026
