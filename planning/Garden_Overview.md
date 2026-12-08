@@ -227,7 +227,7 @@ Old drafts, superseded files, and original ChatGPT conversation dumps in `archiv
 
 ## File Structure
 
-**Start here:** [QUICK_START.md](QUICK_START.md) (5 min) or [../README.md](../README.md) (full navigation)
+**Start here:** [QUICK_START.md](../QUICK_START.md) (5 min) or [../README.md](../README.md) (full navigation)
 
 ```
 GardeningonGreenshadow/

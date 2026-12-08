@@ -4,7 +4,8 @@ Each folder contains all documentation, layouts, checklists, and shopping lists 
 
 ## Current Beds
 
-- **01-potion-patch** - Medicinal herb circular garden
+- **Potion Patch** - Medicinal herb circle, lives in `11-wildwood/11d-tomato-obelisk-circle/`
+- **14-front-yard-wonderland** - Native woodland front yard (plan lives in a Claude doc)
 - **02-bloomveil** - Perennial flower bed
 - **03-edgeworth-corner** - Corner garden bed
 - **04-fernwood** - Shaded woodland plants

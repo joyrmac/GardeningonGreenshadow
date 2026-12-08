@@ -293,7 +293,7 @@ These are already in your garden. No planting needed, just start harvesting and 
 ## File Structure
 
 ```
-gardening/beds/
+garden-beds/11-wildwood/11d-tomato-obelisk-circle/
 ├── Potion_Patch.md ← YOU ARE HERE (hub file)
 ├── Potion_Patch_Concentric_Design.md (philosophy + reasoning)
 ├── Potion_Patch_Positioning_Quick_Guide.md (measurements + placement)

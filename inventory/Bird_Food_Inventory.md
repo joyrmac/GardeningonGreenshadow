@@ -144,11 +144,11 @@
 
 ## 🛒 Shopping List
 
-The Tractor Supply shopping list lives in its own file: **[Tractor_Supply_Shopping_List.md](Tractor_Supply_Shopping_List.md)**
+The Tractor Supply shopping list lives in its own file: **[Tractor_Supply_Shopping_List.md](shopping-lists/Tractor_Supply_Shopping_List.md)**
 
 ## 📹 Wildlife Cameras
 
-The yard camera system plan lives in its own file: **[Yard_Camera_System.md](Yard_Camera_System.md)** — Reolink ecosystem, phased rollout, hub + solar setup.
+The yard camera system plan lives in its own file: **[Yard_Camera_System.md](../planning/Yard_Camera_System.md)** — Reolink ecosystem, phased rollout, hub + solar setup.
 
 ---
 
@@ -242,5 +242,5 @@ If you fall deep into bird audio:
 
 ---
 
-*See also: [Garden_Overview.md](Garden_Overview.md) · [Joy_and_Her_Garden.md](Joy_and_Her_Garden.md)*
+*See also: [Garden_Overview.md](../planning/Garden_Overview.md) · [Joy_and_Her_Garden_Master_Document.md](../planning/Joy_and_Her_Garden_Master_Document.md)*
 

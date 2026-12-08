@@ -7,7 +7,6 @@ How-to guides, care instructions, and seasonal planning.
 - **Planting_How_To.md** - Step-by-step planting instructions
 - **Garden_Care_and_Troubleshooting.md** - Common issues and solutions
 - **Soil_Notes.md** - Soil preparation and maintenance
-- **Spring_Garden_Checklist.md** - Tasks to do this spring
 - **Planting_Calendar_NC.md** - What to plant when in North Carolina
 
 ## Herb & Plant Guides
@@ -19,12 +18,7 @@ How-to guides, care instructions, and seasonal planning.
 
 ## Seasonal Guides
 
-Monthly planning and task lists for each season:
-
-- **seasonal/March_2026_Monthly_Guide.md**
-- **seasonal/April_2026_Monthly_Guide.md**
-- **seasonal/May_2026_Monthly_Guide.md**
-- **seasonal/June_2026_Monthly_Guide.md**
+The 2026 monthly guides (March to June) are finished and live in [archive/seasonal-2026](../archive/seasonal-2026/).
 
 ## See Also
 

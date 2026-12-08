@@ -12,13 +12,13 @@ Everything you need to understand, design, build, and maintain Wildwood as a com
 
 ### **Your Foundation Documents**
 
-1. **[Joy's Astrological Chart](../planning/Joy_Astrological_Chart.md)** — Your soul's blueprint
+1. **[Joy's Astrological Chart](../../planning/Joy_Astrological_Chart.md)** — Your soul's blueprint
    - Big Three, Leo stellium, outer planets, Nodes
    - How your chart shows up in your body and behavior
    - Your Full Moon tension (head vs. heart)
    - Use this whenever you need to remember what drives you
 
-2. **[Garden Philosophy: Joy's Chart](../planning/Garden_Philosophy_Joy_Chart.md)** — Translation layer
+2. **[Garden Philosophy: Joy's Chart](../../planning/Garden_Philosophy_Joy_Chart.md)** — Translation layer
    - How your astrological needs translate to garden design
    - What Virgo, Pisces, Leo, and Taurus need from a garden
    - Solitude zones, water elements, bold color, embodied presence
@@ -36,7 +36,7 @@ Everything you need to understand, design, build, and maintain Wildwood as a com
    - Organization system (labels, maps, maintenance calendar)
    - Implementation timeline (March 2026 onwards)
 
-4. **[Wildwood Color Palette Guide](../planning/Wildwood_Color_Palette_Guide.md)** — Your visual reference
+4. **[Wildwood Color Palette Guide](../../planning/Wildwood_Color_Palette_Guide.md)** — Your visual reference
    - Detailed color breakdown for every bed
    - Jewel tones + bold aesthetic (Leo expressed, Virgo organized)
    - Spring/summer/fall/winter color progressions
@@ -72,7 +72,7 @@ Everything you need to understand, design, build, and maintain Wildwood as a com
 
 ### **Related Guides**
 
-- **[Spiral Herb Garden Guide](../guides/Herb_Spiral_Planting_Guide.md)** — Detailed herb care
+- **[Spiral Herb Garden Guide](../../archive/Spiral_Herb_Garden.md)** — Detailed herb care
 - **[Potion Patch (Tomato Obelisk)](./11d-tomato-obelisk-circle/)** — Separate specialized bed
 
 ---
