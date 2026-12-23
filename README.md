@@ -6,6 +6,14 @@
 
 ---
 
+## The plans (start here)
+
+- 🌳 [Whole Yard Wonderland Plan](https://claude.ai/artifact/8gw3EuaiK92B1LV4s6SiAi) — the big map: every zone, the order to do it in
+- 🏡 [Front Yard Wonderland Plan](https://claude.ai/artifact/2fNxc15veafvqhetHTBSJS) — front yard close-up
+- 🌸 [Front yard plant pictures](https://claude.ai/artifact/HNiCndiddcDn82tuxq39zb) — photos to pick plants from
+
+This repo holds the records: bed details, grids, care guides, seed lists, photos. Garden to-dos go in Joy's Next 3 Days hub. Old files go to `archive/`, never deleted.
+
 ## Quick Links
 
 **New to this garden?** Start here:
@@ -17,7 +25,7 @@
 **Planning & Planting:**
 - 🛠️ [Planting How-To Guide](guides/Planting_How_To.md) — Seed starting, transplanting, spacing, companions
 - 📆 [Planting Calendar NC](guides/Planting_Calendar_NC.md) — What to plant when in Zone 7b
-- 📋 [March Schedule](guides/seasonal/March_Schedule.md) — Day-by-day spring plan
+- 🏡 [Front Yard Wonderland](garden-beds/14-front-yard-wonderland/README.md) — Native woodland front yard, Phase 1 runs Dec 2026 to Mar 2027
 - ✅ [Garden Master Task List](GARDEN_MASTER_TASK_LIST.md) — All tasks organized by garden, with checkboxes
 
 **Reference & Troubleshooting:**
@@ -44,7 +52,7 @@
 
 | Garden | File | What It Is |
 |--------|------|-----------|
-| **Potion Patch** | [garden-beds/01-potion-patch/](garden-beds/01-potion-patch/) | The ONLY medicinal herb garden. Circular with compass-direction layout. Healing & magical herbs only |
+| **Potion Patch** | [garden-beds/11-wildwood/11d-tomato-circle-potion-patch/](garden-beds/11-wildwood/11d-tomato-circle-potion-patch/Potion_Patch.md) | The ONLY medicinal herb garden. 10 ft concentric circle inside the Tomato Obelisk Circle in Wildwood. Healing & magical herbs only |
 | **Bloomveil** | [garden-beds/02-bloomveil/](garden-beds/02-bloomveil/) | Cut flower garden inside Wildwood. L-shaped with 5 color-themed zones. Sunrise Cloud, Berry Patch, Spice Drift, Moonlit Meadow, Twilight Hollow |
 | **Edgeworth Corner** | [garden-beds/03-edgeworth-corner/](garden-beds/03-edgeworth-corner/) | Grid-based pollinator garden (10×15 sunny + 6×4 shade) with dry creek pathway. Grid-based planting by seed source |
 | **Fernwood** | [garden-beds/04-fernwood/](garden-beds/04-fernwood/) | Shade garden on north side. Ferns, hostas, foxglove, seating area. Home for shade plants |
@@ -54,6 +62,13 @@
 | **Wildwood** | [garden-beds/11-wildwood/](garden-beds/11-wildwood/) | Main fenced garden: 8 veggie beds, Bloomveil (cut flowers), Honeyglow Patch (pollinators), corn circle, spiral herb garden, tomato obelisk circle |
 | **Small Gardens** | [garden-beds/07-small-gardens/](garden-beds/07-small-gardens/) | Compact growing: Cat Garden, Blueberry & Raspberry beds, Porch Planters |
 | **Strawberry Patch** | [garden-beds/08-strawberry-patch/](garden-beds/08-strawberry-patch/) | Berry production bed |
+| **Jungle Pocket** | [garden-beds/12-jungle-pocket/](garden-beds/12-jungle-pocket/) | Fun tropical bed around the feeder tree |
+| **Roadside Peony Walk** | [garden-beds/13-roadside-peony-walk/](garden-beds/13-roadside-peony-walk/) | Peony drifts on the street strip |
+| **Front Yard Wonderland** | [garden-beds/14-front-yard-wonderland/](garden-beds/14-front-yard-wonderland/) | Native woodland front yard. Plan lives in a Claude doc |
+| **Back Wall Woods** | [garden-beds/15-back-wall-woods/](garden-beds/15-back-wall-woods/) | New: woodland edge along the brick wall |
+| **The Clearing** | [garden-beds/16-the-clearing/](garden-beds/16-the-clearing/) | New: mowed play loop with low meadow |
+| **Berry Belts** | [garden-beds/17-berry-belts/](garden-beds/17-berry-belts/) | New: native hedgerows inside both side fences |
+| **Cat Garden** | [garden-beds/cat-garden/](garden-beds/cat-garden/) | The cats' bed |
 
 ---
 
@@ -80,7 +95,7 @@ GardeningonGreenshadow/
 │
 ├── garden-beds/                ← Individual garden folders
 │   ├── README.md              ← Overview of all beds
-│   ├── 01-potion-patch/        ← Medicinal herb circle
+│   ├── 11-wildwood/11d-tomato-circle-potion-patch/ ← Potion Patch (medicinal herb circle)
 │   ├── 02-bloomveil/           ← Flower garden
 │   ├── 03-edgeworth-corner/    ← Pollinator garden
 │   ├── 04-fernwood/            ← Shade garden
@@ -98,12 +113,7 @@ GardeningonGreenshadow/
 │   ├── Garden_Care_and_Troubleshooting.md
 │   ├── Soil_Notes.md
 │   ├── Medicinal_Herb_Kit_Guide.md
-│   ├── Planting_Calendar_NC.md
-│   └── seasonal/
-│       ├── March_2026_Monthly_Guide.md
-│       ├── April_2026_Monthly_Guide.md
-│       ├── May_2026_Monthly_Guide.md
-│       └── June_2026_Monthly_Guide.md
+│   └── Planting_Calendar_NC.md
 │
 ├── inventory/                  ← Seeds, plants & shopping
 │   ├── README.md
@@ -174,14 +184,14 @@ The property isn't 15 separate gardens — it's one system:
 To sync your garden schedule to your phone or calendar app:
 
 **Option 1: Direct iCal Subscription**
-- Copy this URL: `https://raw.githubusercontent.com/joyrmac/GardeningonGreenshadow/main/gardening/Joy_Garden_2026.ics`
+- Copy this URL: `https://raw.githubusercontent.com/joyrmac/GardeningonGreenshadow/main/planning/Joy_Garden_2026.ics`
 - In Apple Calendar, Google Calendar, or Outlook:
   - **Mac Calendar:** File → New Calendar Subscription → paste URL
   - **Google Calendar:** Add by URL in "Other calendars" settings
   - **Outlook:** File → Open & Export → Import Calendar → paste URL
 
 **Option 2: Download & Import**
-- Download the [Joy_Garden_2026.ics](gardening/Joy_Garden_2026.ics) file directly
+- Download the [Joy_Garden_2026.ics](planning/Joy_Garden_2026.ics) file directly
 - Import it into your preferred calendar app
 
 ---
@@ -200,4 +210,4 @@ To sync your garden schedule to your phone or calendar app:
 ---
 
 ## Last Updated
-March 23, 2026 — Reorganized into garden-beds, guides, inventory, reference, planning, and archive
+December 8, 2026 — Merged Dec rosemary notes, archived finished 2026 seasonal files and duplicate Potion Patch and Edgeworth files, fixed broken links, added the Front Yard Wonderland folder

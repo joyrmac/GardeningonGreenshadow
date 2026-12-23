@@ -21,7 +21,7 @@ Files excluded (no plant/seed inventory data):
   - **BPL** = Bloomveil_Plant_List.csv
   - **BDP** = Bloomveil_Detailed_Planting.csv
   - **SVSF** = Seed_Varieties_by_Square_Foot.csv
-  - **ECG** = Edgeworth_Corner_Grid.csv
+  - **ECG** = Edgeworth_Grid.csv (garden-beds/03-edgeworth-corner)
 - Items flagged **[MULTI-FILE]** appear in more than one source file.
 - "Garden bed" reflects the assigned zone from the Bloomveil and Edgeworth planting plans where applicable.
 

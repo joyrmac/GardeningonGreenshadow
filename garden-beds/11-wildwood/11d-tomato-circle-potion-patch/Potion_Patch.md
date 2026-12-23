@@ -14,11 +14,11 @@
 
 | Guide | Purpose | Read This When... |
 |-------|---------|-------------------|
-| **[Potion_Patch_Concentric_Design.md](Potion_Patch_Concentric_Design.md)** | Full design reasoning, every plant explained | You want to understand the "why" behind each placement |
+| **[Potion_Patch_Concentric_Design.md](../../../archive/potion-patch-spring-2026/Potion_Patch_Concentric_Design.md)** | Full design reasoning, every plant explained | You want to understand the "why" behind each placement |
 | **[Potion_Patch_Positioning_Quick_Guide.md](Potion_Patch_Positioning_Quick_Guide.md)** | Practical positioning with exact measurements | You're ready to mark the circle and start planting |
 | **[Potion_Patch_Planting_Guide.md](Potion_Patch_Planting_Guide.md)** | 4-phase timeline (March→June), spacing tables, maintenance | You're ready to plant and need step-by-step instructions |
 | **[Potion_Patch_Shopping_List.md](Potion_Patch_Shopping_List.md)** | Complete plant/seed list with costs, budgets, sourcing | You need to buy plants and seeds ($127-425) |
-| **[Potion_Patch_Visual_Guide.md](Potion_Patch_Visual_Guide.md)** | Diagrams, spacing reference, growth timeline | You're a visual learner or want to see growth progression |
+| **[Potion_Patch_Visual_Guide.md](../../../archive/potion-patch-spring-2026/Potion_Patch_Visual_Guide.md)** | Diagrams, spacing reference, growth timeline | You're a visual learner or want to see growth progression |
 | **[Potion_Patch_Accessories_Guide.md](Potion_Patch_Accessories_Guide.md)** | Mirror, bee house, stepping stones, drying rack, more | You want to add witchy/functional touches |
 
 ---
@@ -195,8 +195,8 @@ See [Potion_Patch_Accessories_Guide.md](Potion_Patch_Accessories_Guide.md) for p
 
 **If you have 30 minutes:**
 1. Read this file (overview)
-2. Skim [Potion_Patch_Concentric_Design.md](Potion_Patch_Concentric_Design.md) — understand the "why"
-3. Look at [Potion_Patch_Visual_Guide.md](Potion_Patch_Visual_Guide.md) — see diagrams
+2. Skim [Potion_Patch_Concentric_Design.md](../../../archive/potion-patch-spring-2026/Potion_Patch_Concentric_Design.md) — understand the "why"
+3. Look at [Potion_Patch_Visual_Guide.md](../../../archive/potion-patch-spring-2026/Potion_Patch_Visual_Guide.md) — see diagrams
 
 **If you're ready to plant (next week):**
 1. Read [Potion_Patch_Positioning_Quick_Guide.md](Potion_Patch_Positioning_Quick_Guide.md) — exact measurements
@@ -293,13 +293,11 @@ These are already in your garden. No planting needed, just start harvesting and 
 ## File Structure
 
 ```
-gardening/beds/
+garden-beds/11-wildwood/11d-tomato-circle-potion-patch/
 ├── Potion_Patch.md ← YOU ARE HERE (hub file)
-├── Potion_Patch_Concentric_Design.md (philosophy + reasoning)
 ├── Potion_Patch_Positioning_Quick_Guide.md (measurements + placement)
 ├── Potion_Patch_Planting_Guide.md (timeline + instructions)
 ├── Potion_Patch_Shopping_List.md (costs + sourcing)
-├── Potion_Patch_Visual_Guide.md (diagrams + growth)
 └── Potion_Patch_Accessories_Guide.md (witchy touches)
 ```
 

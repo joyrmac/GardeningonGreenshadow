@@ -25,7 +25,7 @@ A practical sequence so you don't have to redo work:
 
 ## PROJECT 1 — Potion Patch: Plan, Measure, and Direct-Sow
 
-The marquee project. The Potion Patch is the C-shaped 10 ft diameter medicinal herb circle inside the Tomato Circle. Full design at `garden-beds/11-wildwood/11d-tomato-obelisk-circle/Potion_Patch.md`.
+The marquee project. The Potion Patch is the C-shaped 10 ft diameter medicinal herb circle inside the Tomato Circle. Full design at `garden-beds/11-wildwood/11d-tomato-circle-potion-patch/Potion_Patch.md`.
 
 ### A. Bed Status Check (do this FIRST)
 

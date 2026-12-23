@@ -45,7 +45,7 @@
 **By April 15:**
 - [ ] All danger of frost has passed — transplant warm-season stuff (tomatoes, peppers, basil, etc.)
 
-See [March_Schedule.md](guides/seasonal/March_Schedule.md) for the full day-by-day plan.
+See [Planting_Calendar_NC.md](guides/Planting_Calendar_NC.md) for the full day-by-day plan.
 
 ---
 
@@ -101,7 +101,7 @@ All your garden dates in one place. Add to your phone/Google Calendar:
 ## 🎯 Next Steps
 
 1. **Today:** Read [Garden_Overview.md](planning/Garden_Overview.md) (the philosophy part makes sense of everything)
-2. **This week:** Check [March_Schedule.md](guides/seasonal/March_Schedule.md) and start seeds
+2. **This week:** Check [Planting_Calendar_NC.md](guides/Planting_Calendar_NC.md) and start seeds
 3. **By April 15:** Have seedlings hardened off and ready to plant
 4. **Ongoing:** Reference [Planting_Calendar_NC.md](guides/Planting_Calendar_NC.md) for what's next
 
@@ -110,7 +110,7 @@ All your garden dates in one place. Add to your phone/Google Calendar:
 ## 🔗 Key Files (Bookmark These)
 
 - **What to plant when:** [Planting_Calendar_NC.md](guides/Planting_Calendar_NC.md)
-- **This month's plan:** [March_Schedule.md](guides/seasonal/March_Schedule.md)
+- **This month's plan:** [Planting_Calendar_NC.md](guides/Planting_Calendar_NC.md)
 - **How to do things:** [Planting_How_To.md](guides/Planting_How_To.md)
 - **Troubleshoot problems:** [Garden_Care_and_Troubleshooting.md](guides/Garden_Care_and_Troubleshooting.md)
 - **All your seeds:** [Master_Seed_and_Plant_List.md](inventory/Master_Seed_and_Plant_List.md)

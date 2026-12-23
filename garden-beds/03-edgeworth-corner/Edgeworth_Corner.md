@@ -155,4 +155,4 @@ Against the screen room wall. Morning sun, afternoon shade.
 
 ---
 
-*Data files: `inventory/Edgeworth_Corner_Grid.csv`, `inventory/Seed_Varieties_by_Square_Foot.csv`*
+*Data files: `garden-beds/03-edgeworth-corner/Edgeworth_Grid.csv`, `inventory/Seed_Varieties_by_Square_Foot.csv`*

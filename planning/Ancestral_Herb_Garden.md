@@ -1,7 +1,7 @@
 # Your Ancestral Herb Garden & Witchy Garden Practices
 ## Growing Your Heritage, Creating Ritual Space
 
-> Foundational doc tying Joy's ancestry (Celtic, Germanic, Eastern European, French) to the plants and rituals of Greenshadow. Cross-referenced from `Joy_and_Her_Garden_Master_Document.md`, `Garden_Philosophy_Joy_Chart.md`, `guides/Smudging_and_Scent_Burning_Guide.md`, and `garden-beds/11-wildwood/11d-tomato-obelisk-circle/Potion_Patch.md`.
+> Foundational doc tying Joy's ancestry (Celtic, Germanic, Eastern European, French) to the plants and rituals of Greenshadow. Cross-referenced from `Joy_and_Her_Garden_Master_Document.md`, `Garden_Philosophy_Joy_Chart.md`, `guides/Smudging_and_Scent_Burning_Guide.md`, and `garden-beds/11-wildwood/11d-tomato-circle-potion-patch/Potion_Patch.md`.
 
 Your ancestors knew magic. They grew specific herbs, performed specific rituals, understood the earth in ways that were systematic and real. This guide maps what **your heritage actually used** and how to recreate that knowledge in your own garden.
 

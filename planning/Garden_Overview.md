@@ -227,7 +227,7 @@ Old drafts, superseded files, and original ChatGPT conversation dumps in `archiv
 
 ## File Structure
 
-**Start here:** [QUICK_START.md](QUICK_START.md) (5 min) or [../README.md](../README.md) (full navigation)
+**Start here:** [QUICK_START.md](../QUICK_START.md) (5 min) or [../README.md](../README.md) (full navigation)
 
 ```
 GardeningonGreenshadow/
@@ -239,11 +239,9 @@ GardeningonGreenshadow/
     │
     ├── beds/                     ← Garden plans (8 gardens + Potion Patch with 7 guides)
     │   ├── Potion_Patch.md        ← Hub file (medicinal healing circle)
-    │   ├── Potion_Patch_Concentric_Design.md
     │   ├── Potion_Patch_Positioning_Quick_Guide.md
     │   ├── Potion_Patch_Planting_Guide.md
     │   ├── Potion_Patch_Shopping_List.md
-    │   ├── Potion_Patch_Visual_Guide.md
     │   ├── Potion_Patch_Accessories_Guide.md
     │   ├── Bloomveil.md
     │   ├── Wildwood.md            ← Contains Potion Patch (inside Tomato Circle)

@@ -133,6 +133,6 @@ The hunter cat is part of why this system exists. Use the cameras to:
 
 ## 🔗 Related Docs
 
-- [Bird_Food_Inventory.md](Bird_Food_Inventory.md) — feeder lineup the cameras will watch
-- [Tractor_Supply_Shopping_List.md](Tractor_Supply_Shopping_List.md) — feed & deterrent supplies
+- [Bird_Food_Inventory.md](../inventory/Bird_Food_Inventory.md) — feeder lineup the cameras will watch
+- [Tractor_Supply_Shopping_List.md](../inventory/shopping-lists/Tractor_Supply_Shopping_List.md) — feed & deterrent supplies
 - [Garden_Overview.md](Garden_Overview.md) — broader property context
