@@ -3,7 +3,7 @@
 
 > Field reference for today's Potion Patch installation. Heavy rain Sun 2am–6pm = perfect for settling in perennials TODAY before the storm. **Plant live perennials now, sow seeds later** (heavy rain washes seeds away).
 
-> Full design context: `garden-beds/11-wildwood/11d-tomato-obelisk-circle/Potion_Patch.md`
+> Full design context: `garden-beds/11-wildwood/11d-tomato-circle-potion-patch/Potion_Patch.md`
 
 ---
 

@@ -8,11 +8,6 @@ A circular medicinal herb garden designed for growing healing and magical herbs.
 - **Potion_Patch_Planting_Guide.md** - Detailed planting instructions
 - **Potion_Patch_Positioning_Quick_Guide.md** - Quick reference for positions
 
-## Design & Layout
-
-- **Potion_Patch_Concentric_Design.md** - Concentric ring design option
-- **Potion_Patch_Visual_Guide.md** - Visual diagrams and sketches
-
 ## Shopping & Setup
 
 - **Potion_Patch_Shopping_List.md** - What to buy
@@ -24,7 +19,7 @@ A circular medicinal herb garden designed for growing healing and magical herbs.
 2. Follow **Potion_Patch_Planting_Guide.md**
 3. Use **Potion_Patch_Positioning_Quick_Guide.md** for placement
 
-Older spring 2026 files (compass layout, checklist, planting reference, May 2 field guide) are in [archive/potion-patch-spring-2026](../../../archive/potion-patch-spring-2026/).
+Older files (compass layout, checklist, planting reference, May 2 field guide, plus the concentric design and visual guide, which repeat the ring layout in the positioning guide) are in [archive/potion-patch-spring-2026](../../../archive/potion-patch-spring-2026/).
 
 ## Herbs Included
 

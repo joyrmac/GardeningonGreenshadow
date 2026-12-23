@@ -1,6 +1,15 @@
 # Garden Status
 
-**Last Updated:** April 6, 2026
+**Last Updated:** December 23, 2026 (winter note added; bed entries below are from spring 2026)
+
+---
+
+## Winter 2026–27 at a glance
+
+- **Big project:** the native front yard, Phase 1 (clear, stake, plant trees) runs Dec 2026 to mid-Mar 2027. Plan: [Front Yard Wonderland Plan](https://claude.ai/artifact/2fNxc15veafvqhetHTBSJS). Whole yard: [Whole Yard Wonderland Plan](https://claude.ai/artifact/8gw3EuaiK92B1LV4s6SiAi).
+- **Growing indoors:** rosemary from seed (see In Progress below).
+- **Not yet checked this winter:** the bed entries below still show their spring 2026 status. Walk the beds and update them before spring planting.
+- The full 2026 season copy of this file is saved in `archive/seasonal-2026/`.
 
 ---
 

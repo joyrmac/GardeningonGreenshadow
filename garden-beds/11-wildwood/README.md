@@ -73,7 +73,7 @@ Everything you need to understand, design, build, and maintain Wildwood as a com
 ### **Related Guides**
 
 - **[Spiral Herb Garden Guide](../../archive/Spiral_Herb_Garden.md)** — Detailed herb care
-- **[Potion Patch (Tomato Obelisk)](./11d-tomato-obelisk-circle/)** — Separate specialized bed
+- **[Potion Patch (Tomato Obelisk)](./11d-tomato-circle-potion-patch/)** — Separate specialized bed
 
 ---
 

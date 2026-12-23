@@ -4,18 +4,26 @@ Each folder contains all documentation, layouts, checklists, and shopping lists 
 
 ## Current Beds
 
-- **Potion Patch** - Medicinal herb circle, lives in `11-wildwood/11d-tomato-obelisk-circle/`
-- **14-front-yard-wonderland** - Native woodland front yard (plan lives in a Claude doc)
-- **02-bloomveil** - Perennial flower bed
-- **03-edgeworth-corner** - Corner garden bed
-- **04-fernwood** - Shaded woodland plants
-- **05-gloam** - Medicinal herb garden
-- **06-obelisk** - Vertical growing with trellis
-- **07-small-gardens** - Compact growing options
+Names match the zones in the [Whole Yard Wonderland Plan](https://claude.ai/artifact/8gw3EuaiK92B1LV4s6SiAi), the big-picture plan for the whole yard.
+
+- **02-bloomveil** - Cut flower bed inside Wildwood
+- **03-edgeworth-corner** - Butterfly and hummingbird bed
+- **04-fernwood** - Shaded fern woodland
+- **05-gloam** - Firefly shade garden under the magnolia
+- **07-small-gardens** - Compact growing: blueberry, raspberry, porch planters
 - **08-strawberry-patch** - Berry production bed
-- **09-swingnook** - Seating area garden
-- **10-wayward-meadow** - Wildflower meadow
-- **11-wildwood** - Natural woodland garden
+- **09-swingnook** - Shady pergola retreat
+- **10-wayward-meadow** - Native prairie meadow
+- **11-wildwood** - Main fenced food and potion garden
+  - **11-wildwood/11d-tomato-circle-potion-patch** - Potion Patch, the medicinal herb circle inside the Tomato Circle
+  - **11-wildwood/alchemist-pond** - The pond
+- **12-jungle-pocket** - Fun tropical bed by the feeder tree
+- **13-roadside-peony-walk** - Peony strip by the street
+- **14-front-yard-wonderland** - Native woodland front yard (plan lives in a Claude doc)
+- **15-back-wall-woods** - New zone: woodland edge along the brick wall (plan only)
+- **16-the-clearing** - New zone: mowed play loop with low meadow (plan only)
+- **17-berry-belts** - New zone: native hedgerows inside both side fences (plan only)
+- **cat-garden** - The cats' bed
 
 ## In Each Bed Folder
 

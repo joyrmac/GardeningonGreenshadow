@@ -373,7 +373,7 @@ This is "the garden as my spiritual practice" — not separate, not performative
 - `planning/Property_Map.md` — Spatial layout
 - `planning/Joy_and_Her_Garden_Master_Document.md` — Personal/identity context, Sabbat harvest calendar
 - `guides/Smudging_and_Scent_Burning_Guide.md` — Bundle and loose-incense recipes
-- `garden-beds/11-wildwood/11d-tomato-obelisk-circle/Potion_Patch.md` — Medicinal circle plan
+- `garden-beds/11-wildwood/11d-tomato-circle-potion-patch/Potion_Patch.md` — Medicinal circle plan
 - `garden-beds/11-wildwood/Wildwood.md` — Spiral Herb Garden + Frog Pond + Mint Bed
 - `reference/Wild_Plants_Identified_2026.md` — Property biodiversity record
 
